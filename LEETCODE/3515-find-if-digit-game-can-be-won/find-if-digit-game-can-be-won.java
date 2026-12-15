@@ -7,7 +7,7 @@ class Solution {
             s += n;
             if(n < 10){
                 sd += n;
-            }else{
+            } else{
                 dd += n;
             }
         }
